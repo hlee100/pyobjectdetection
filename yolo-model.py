@@ -1,7 +1,7 @@
 from ultralytics import YOLO
 
-path = "C:\\py-yolo\\Facial-Recognition--1\\data.yaml"
+path = "C:\\Py-Yolo\\Car-Detection-1\\data.yaml"
 
-model = YOLO("yolo11n.pt")
+model = YOLO("yolo12n.pt")
 
-model.train(data=path, epochs=50, imgsz=640)
+model.train(data=path, epochs=100, imgsz=640)

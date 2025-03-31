@@ -1,6 +1,6 @@
 from ultralytics import YOLO
 
-model = YOLO("runs\\detect\\train4\\weights\\best.pt")
+model = YOLO("C:\\Py-Yolo\\runs\\detect\\train2\\weights\\best.pt")
 
 results = model(source="moving-cars.mp4", show=True, stream=True)
 
