@@ -1,6 +1,6 @@
 from ultralytics import YOLO
 
-model = YOLO("yolo12n.pt")
+model = YOLO("yolo26n.pt")
 
 results = model.track(source=0, show=True, stream=True, tracker="bytetrack.yaml")
 

@@ -1,10 +1,13 @@
 from ultralytics import YOLO
+import cv2
 
-model = YOLO("C:\\PyYolo\\runs\\detect\\train\\weights\\best.pt")
+def main():
+    model = YOLO("C:\\PyYolo\\runs\\detect\\train-2\\weights\\best.pt")
 
-results = model(source="moving-cars.mp4", show=True, stream=True)
+    results = model(source="moving-cars.mp4", show=True, stream=True)
 
-for r in results:
-    boxes = r.boxes
-    masks = r.masks
-    probs = r.probs
+    for r in results:
+        boxes = r.boxes
+
+if __name__ == '__main__':
+     main()
