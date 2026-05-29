@@ -2,7 +2,7 @@ from ultralytics import YOLO
 import cv2
 
 def main():
-    model = YOLO("C:\\PyYolo\\runs\\detect\\train-2\\weights\\best.pt")
+    model = YOLO("C:\\PyYolo\\runs\\detect\\train\\weights\\best.pt")
 
     results = model(source="moving-cars.mp4", show=True, stream=True)
 
